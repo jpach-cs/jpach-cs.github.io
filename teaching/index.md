@@ -29,6 +29,8 @@ Welcome to my academic courses portal. Below you can find the active courses for
 
 ## Fall 2026
 
+CSCI:
+
 ### 1. [CSCI 112 — Programming with C]({{ '/teaching/csci-112/' | relative_url }})
 
 An introductory course focused on structured programming in ANSI/ISO C. This semester, we emphasize low-level memory mechanics, system standard library implementation (e.g., writing our own `atoi`), and automated testing workflows via GitHub.
@@ -37,16 +39,22 @@ An introductory course focused on structured programming in ANSI/ISO C. This sem
 
 Transitioning from pure programming to software construction. Focuses on core data structures, algorithms, and a bridge between C, C++, and Python.
 
-### 3. [ESOF 322 — Software Engineering]({{ '/teaching/esof-322/' | relative_url }})
-
-Advanced Git workflows, team-based development, code reviews, and testing strategies.
-
-### 4. [CSCI 446 — Artificial Intelligence]({{ '/teaching/csci-446/' | relative_url }})
+### 3. [CSCI 446 — Artificial Intelligence]({{ '/teaching/csci-446/' | relative_url }})
 
 A full-scale course covering foundational and modern AI principles, expanding upon classical introduction models.
 
+ESOF:
+
+### 4. [ESOF 322 — Software Engineering]({{ '/teaching/esof-322/' | relative_url }})
+
+Advanced Git workflows, team-based development, code reviews, and testing strategies.
+
+
+
 
 ## Spring 2027
+
+CSCI:
 
 ### 1. [CSCI 255 — Introduction Embedded Systems]({{ '/teaching/csci-255/' | relative_url }})
 
@@ -59,6 +67,8 @@ A full-scale course covering foundational and modern AI principles, expanding up
 ### 3. [CSCI 361 — Computer Architecture]({{ '/teaching/esof-322/' | relative_url }})
 
 ...
+
+ESOF:
 
 ### 4. [ESOF 427 — Software Design & Architecture]({{ '/teaching/csci-446/' | relative_url }})
 
