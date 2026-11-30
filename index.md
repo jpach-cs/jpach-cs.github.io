@@ -19,20 +19,43 @@ Montana Technological University — Butte, MT
 
 ---
 
-### Profile
+## Profile
 
  
 
 I am an interdisciplinary scientist and computer science educator with over 12 years of university teaching experience. My academic background combines doctoral tracks in both Computer Science and History, focusing on pattern recognition, computer vision, and historical document analysis.
 
-### Teaching (Fall 2026)
+## Teaching 
+### Fall (2026)
+
+CSCI:
 
 * [CSCI 112 — Programming with C]({{ '/teaching/csci-112/' | relative_url }})
 * [CSCI 232 — Data Structures and Algorithms]({{ '/teaching/csci-232/' | relative_url }})
-* [ESOF 322 — Software Engineering]({{ '/teaching/esof-322/' | relative_url }})
 * [CSCI 446 — Artificial Intelligence]({{ '/teaching/csci-446/' | relative_url }})
 
-### Core Research Interests
+ESOF:
+
+* [ESOF 322 — Software Engineering]({{ '/teaching/esof-322/' | relative_url }})
+
+
+
+### Spring (2027)
+
+
+
+CSCI:
+
+* [CSCI 255 — Introduction Embedded Systems]({{ '/teaching/csci-255/' | relative_url }})
+* [CSCI 332 — Design & Analysis of Algorithms]({{ '/teaching/csci-232/' | relative_url }})
+* [CSCI 361 — Computer Architecture]({{ '/teaching/esof-322/' | relative_url }})
+
+ESOF:
+
+* [ESOF 427 — Software Design & Architecture]({{ '/teaching/csci-446/' | relative_url }})
+
+
+## Core Research Interests
 
 * Handwritten document analysis & writer identification
 * Unconstrained handwriting text line detection
