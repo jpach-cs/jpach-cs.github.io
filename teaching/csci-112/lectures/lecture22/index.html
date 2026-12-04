@@ -3479,6 +3479,7 @@ section.blank h1 {
 }
 ;background-color:#fdfaf3;background-image:none;" data-marpit-pagination-total="38">
 <h1 id="todays-route">Today's route</h1>
+<div class = "justify lh-10">
 <ul>
 <li>The problem engineers were trying to solve</li>
 <li>Dennis Ritchie, Ken Thompson, and Bell Labs</li>
@@ -3488,7 +3489,7 @@ section.blank h1 {
 <li>C's descendants and its role in today's software</li>
 <li>What the history teaches us as programmers</li>
 </ul>
-<p><strong>Timing:</strong> approximately 50 minutes, including short pauses and discussion.</p>
+</div>
 <footer>CSCI 112 | Programming with C |  J. L. Pach</footer>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="4" data-class="caption-slide" data-paginate="true" data-background-color="#fdfaf3" data-footer="CSCI 112 | Programming with C |  J. L. Pach" data-theme="default" data-style="/* 1. DESIGN TOKENS - Zmienne sterujące całym systemem */
@@ -5794,7 +5795,7 @@ section.blank h1 {
 }
 ;background-color:#fdfaf3;background-image:none;" data-marpit-pagination-total="38">
 <h1 id="the-world-before-c">The world before C</h1>
-<div class="justify lh-15">
+<div class="justify lh-20">
 <ul>
 <li>
 <p>In the 1960s and early 1970s, computers were expensive, memory was limited, and hardware architectures differed significantly.</p>
@@ -6978,7 +6979,8 @@ section.blank h1 {
 MOV AX, 5
 ADD AX, 3
 </code></pre>
-<pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-c"><span class="hljs-type">int</span> result = <span class="hljs-number">5</span> + <span class="hljs-number">3</span>;
+<pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-c">
+<span class="hljs-type">int</span> result = <span class="hljs-number">5</span> + <span class="hljs-number">3</span>;
 </code></pre>
 <p>Same idea. Different level of abstraction.</p>
 </div>
@@ -9303,7 +9305,7 @@ section.blank h1 {
 }
 ;background-color:#fdfaf3;background-image:none;" data-marpit-pagination-total="38">
 <h1 id="meet-dennis-ritchie">Meet Dennis Ritchie</h1>
-<div class="justify lh-10">
+<div class="justify lh-20">
 <p><strong>Dennis MacAlistair Ritchie (1941–2011)</strong> was an American computer scientist at Bell Labs.</p>
 <ul>
 <li>Creator and principal designer of the C programming language</li>
@@ -11634,26 +11636,27 @@ section.blank h1 {
 <div class="justify lh-10">
 <p>C did not appear from nothing. Its family tree is usually described as:</p>
 </div>
+<div class="columns">
+<div class="">
 <pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-text">          BCPL
    Martin Richards
-          |
           v
            B
      Ken Thompson
-          |
           v
            C
      Dennis Ritchie
           |
           +------&gt; C++
-          |
           +------&gt; Objective-C
-          |
           +------&gt; many other descendants
 </code></pre>
+</div>
+<div class="justify lh-10">
 <blockquote>
 <p>This is not a story of copying a finished language. It is a story of adapting ideas to new machines and new problems.</p>
 </blockquote>
+</div></div>
 <footer>CSCI 112 | Programming with C |  J. L. Pach</footer>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="11" data-class="invert" data-paginate="true" data-background-color="#fdfaf3" data-footer="CSCI 112 | Programming with C |  J. L. Pach" data-theme="default" data-style="/* 1. DESIGN TOKENS - Zmienne sterujące całym systemem */
@@ -13982,12 +13985,12 @@ section.blank h1 {
 <li>
 <p>B was essentially typeless: it treated data as machine-sized cells rather than distinguishing types such as <code>char</code>, <code>int</code>, and <code>float</code>.</p>
 </li>
-<li>
-<p>That made it compact, but it became a problem when the team moved to byte-addressed hardware such as the PDP-11.</p>
-</li>
 </ul>
 </div>
 <div>
+<ul>
+<li>That made it compact, but it became a problem when the team moved to byte-addressed hardware such as the PDP-11.</li>
+</ul>
 <pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-c"><span class="hljs-comment">/* B-like idea:
    one general machine word */</span>
 <span class="hljs-keyword">auto</span> value;
@@ -17492,7 +17495,8 @@ section.blank h1 {
 <h1 id="what-about-the-ternary-operator">What about the ternary operator?</h1>
 <div class="justify lh-15">
 <p>You may know this expression:</p>
-<pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-c"><span class="hljs-type">int</span> max = (a &gt; b) ? a : b;
+<pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-c">
+<span class="hljs-type">int</span> max = (a &gt; b) ? a : b;
 </code></pre>
 <ul>
 <li>
@@ -21008,6 +21012,7 @@ section.blank h1 {
 <h1 id="c-made-memory-relationships-explicit">C made memory relationships explicit</h1>
 <div class="justify lh-15">
 <p>Pointers and arrays were not invented from nothing, but C gave them a more systematic typed interpretation.</p>
+</div><div class="">
 <pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-c"><span class="hljs-type">int</span> number = <span class="hljs-number">42</span>;
 <span class="hljs-type">int</span> *ptr = &amp;number;
 
@@ -24514,7 +24519,7 @@ section.blank h1 {
 }
 ;background-color:#fdfaf3;background-image:none;" data-marpit-pagination-total="38">
 <h1 id="c-and-unix-grew-together">C and Unix grew together</h1>
-<div class="justify lh-20">
+<div class="justify lh-30">
 <ul>
 <li>
 <p>C was designed as a system implementation language for Unix.</p>
@@ -25679,7 +25684,7 @@ section.blank h1 {
 }
 ;background-color:#fdfaf3;background-image:none;" data-marpit-pagination-total="38">
 <h1 id="why-was-rewriting-unix-in-c-so-important">Why was rewriting Unix in C so important?</h1>
-<div class="justify lh-15">
+<div class="justify lh-20">
 <ul>
 <li>
 <p>Before this transition, moving an operating system to another processor often meant rewriting large amounts of assembly code.</p>
@@ -25691,7 +25696,9 @@ section.blank h1 {
 <p>The new machine still needed a suitable compiler, low-level hardware support, and pl- atform-specific code. But the majority of the operating system could remain recognizably the same.</p>
 </li>
 </ul>
+<blockquote>
 <p><strong>Portability changed from a dream into an engineering strategy.</strong></p>
+</blockquote>
 </div>
 <footer>CSCI 112 | Programming with C |  J. L. Pach</footer>
 </section>
@@ -28009,30 +28016,27 @@ section.blank h1 {
 }
 ;background-color:#fdfaf3;background-image:none;" data-marpit-pagination-total="38">
 <h1 id="the-compilation-model">The compilation model</h1>
+<div class="columns">
+<div class="">
 <pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-text">C source code
-     |
      v
 Preprocessor
-     |
      v
 Compiler
-     |
      v
 Assembly / machine code
-     |
      v
 Object files
-     |
      v
 Linker + libraries
-     |
      v
 Executable program
 </code></pre>
-<div class="justify">
+</div>
+<div class="justify lh-10">
 <p>The compiler translates C into instructions for a target architecture. The linker combines object files and libraries into a program.</p>
 <p>This model helped C become a practical language for many different processors and operating systems.</p>
-</div>
+</div></div>
 <footer>CSCI 112 | Programming with C |  J. L. Pach</footer>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="25" data-class="invert" data-paginate="true" data-background-color="#fdfaf3" data-footer="CSCI 112 | Programming with C |  J. L. Pach" data-theme="default" data-style="/* 1. DESIGN TOKENS - Zmienne sterujące całym systemem */
@@ -29186,18 +29190,20 @@ section.blank h1 {
 ;background-color:#fdfaf3;background-image:none;" data-marpit-pagination-total="38">
 <h1 id="a-necessary-correction-about-modern-languages">A necessary correction about modern languages</h1>
 <div class="justify lh-15">
-<p>It is tempting to say that Rust, C++, and other languages are “translated into C”.</p>
+<p>It is tempting to say that Rust, C++, and other languages are <em>translated into C</em>.</p>
 <p>That is <strong>not generally true</strong>.</p>
 <ul>
 <li>C++ compilers commonly translate C++ into an intermediate representation and then generate machine code.</li>
 <li>Rust commonly uses LLVM's intermediate representation before generating machine code.</li>
 <li>Some tools and compilers can emit C as a target, but that is one possible route, not the universal pipeline.</li>
 </ul>
+<blockquote>
 <p>C's influence is real — but it is not because every modern language secretly becomes C.</p>
+</blockquote>
 </div>
 <footer>CSCI 112 | Programming with C |  J. L. Pach</footer>
 </section>
-</foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="26" data-class="invert" data-paginate="true" data-background-color="#fdfaf3" data-footer="CSCI 112 | Programming with C |  J. L. Pach" data-theme="default" data-style="/* 1. DESIGN TOKENS - Zmienne sterujące całym systemem */
+</foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="26" data-class="blank invert" data-paginate="true" data-background-color="#fdfaf3" data-footer="CSCI 112 | Programming with C |  J. L. Pach" data-theme="default" data-style="/* 1. DESIGN TOKENS - Zmienne sterujące całym systemem */
 :root {
   /* Kolory */
   --color-bg: #fdfaf3;
@@ -29771,7 +29777,7 @@ section.blank {
 section.blank h1 {
   display: none !important;
 }
-" lang="POSIX" class="invert" data-marpit-pagination="25" style="--class:invert;--paginate:true;--background-color:#fdfaf3;--footer:CSCI 112 | Programming with C |  J. L. Pach;--theme:default;--style:/* 1. DESIGN TOKENS - Zmienne sterujące całym systemem */
+" lang="POSIX" class="blank invert" data-marpit-pagination="25" style="--class:blank invert;--paginate:true;--background-color:#fdfaf3;--footer:CSCI 112 | Programming with C |  J. L. Pach;--theme:default;--style:/* 1. DESIGN TOKENS - Zmienne sterujące całym systemem */
 :root {
   /* Kolory */
   --color-bg: #fdfaf3;
@@ -30346,8 +30352,8 @@ section.blank h1 {
   display: none !important;
 }
 ;background-color:#fdfaf3;background-image:none;" data-marpit-pagination-total="38">
-<h1 id="so-where-is-c-today">So where is C today?</h1>
-<div class="justify lh-15">
+<h2 id="so-where-is-c-today">So where is C today?</h2>
+<div class="justify lh-10">
 <p>C remains central wherever software must interact closely with hardware or operate with predictable resource use.</p>
 <p>Examples include:</p>
 <ul>
@@ -30358,7 +30364,9 @@ section.blank h1 {
 <li>Databases, storage engines, and performance-critical libraries</li>
 <li>Scientific and engineering software</li>
 </ul>
+<blockquote>
 <p>The Linux kernel, for example, is written primarily in C, with architecture-specific assembly and other supporting pieces.</p>
+</blockquote>
 </div>
 <footer>CSCI 112 | Programming with C |  J. L. Pach</footer>
 </section>
@@ -31512,10 +31520,18 @@ section.blank h1 {
 }
 ;background-color:#fdfaf3;background-image:none;" data-marpit-pagination-total="38">
 <h1 id="a-concrete-example-the-linux-kernel">A concrete example: the Linux kernel</h1>
-<div class="justify lh-15">
+<div class="justify lh-20">
+<ul>
+<li>
 <p>The Linux kernel's own documentation identifies C as its implementation language.</p>
+</li>
+<li>
 <p>That does not mean every line is C: architecture-specific assembly and other build-system components also matter.</p>
+</li>
+<li>
 <p>But it is a powerful modern example of C's continuing role in software that manages processors, memory, devices, filesystems, and processes.</p>
+</li>
+</ul>
 </div>
 <footer>CSCI 112 | Programming with C |  J. L. Pach</footer>
 </section>
@@ -32680,7 +32696,9 @@ section.blank h1 {
 <li>A language that can be implemented on many architectures</li>
 </ul>
 <p>C also influenced the design and implementation of later languages, tools, APIs, and operating systems.</p>
+<blockquote>
 <p>Its impact is not limited to programs whose filenames end in <code>.c</code>.</p>
+</blockquote>
 </div>
 <footer>CSCI 112 | Programming with C |  J. L. Pach</footer>
 </section>
@@ -33834,7 +33852,7 @@ section.blank h1 {
 }
 ;background-color:#fdfaf3;background-image:none;" data-marpit-pagination-total="38">
 <h1 id="the-book-the-c-programming-language">The book: <em>The C Programming Language</em></h1>
-<div class="justify lh-15">
+<div class="justify lh-20">
 <ul>
 <li>
 <p><strong>The C Programming Language</strong>, by Brian W. Kernighan and Dennis M. Ritchie, first appeared in 1978.</p>
@@ -35011,7 +35029,9 @@ section.blank h1 {
 <li>It helped programmers share a common understanding of C.</li>
 </ul>
 <p>The second edition, published in 1988, covered the ANSI C era.</p>
+<blockquote>
 <p>It remains an influential example of technical writing — even though modern C standards have moved on.</p>
+</blockquote>
 </div>
 <footer>CSCI 112 | Programming with C |  J. L. Pach</footer>
 </section>
@@ -36174,7 +36194,9 @@ section.blank h1 {
 <li>The ISO standard followed in 1990.</li>
 <li>The language has continued to evolve through later revisions.</li>
 </ul>
+<blockquote>
 <p>Standardization helped developers write programs that could be moved between conforming implementations with fewer surprises.</p>
+</blockquote>
 </div>
 <footer>CSCI 112 | Programming with C |  J. L. Pach</footer>
 </section>
@@ -37335,8 +37357,10 @@ section.blank h1 {
 <li><strong>14.2%</strong> of respondents had done extensive development work in C over the previous year.</li>
 <li><strong>45.9%</strong> of C users placed it in the survey's “admired” category — they had used it and wanted to continue using it.</li>
 </ul>
-<p>This is not a count of all C code in the world. It is a survey of developers who responded.</p>
-<p>The important point: C is not merely a historical curiosity. It remains an actively used language.</p>
+<blockquote>
+<p>This is not a count of all C code in the world. It is a survey of developers who responded.<br />
+The important point: C is not merely a historical curiosity. It remains an actively used language.</p>
+</blockquote>
 </div>
 <footer>CSCI 112 | Programming with C |  J. L. Pach</footer>
 </section>
@@ -38489,8 +38513,8 @@ section.blank h1 {
   display: none !important;
 }
 ;background-color:#fdfaf3;background-image:none;" data-marpit-pagination-total="38">
-<h1 id="the-invisible-scale-of-c">The “invisible” scale of C</h1>
-<div class="justify lh-15">
+<h1 id="the-invisible-scale-of-c">The <code>invisible</code> scale of C</h1>
+<div class="justify lh-20">
 <ul>
 <li>
 <p>A language's influence is difficult to estimate by counting tutorials, job advertisements, or social-media posts.</p>
@@ -39658,7 +39682,7 @@ section.blank h1 {
 }
 ;background-color:#fdfaf3;background-image:none;" data-marpit-pagination-total="38">
 <h1 id="is-c-underrated">Is C underrated?</h1>
-<div class="justify lh-15">
+<div class="justify lh-20">
 <ul>
 <li>
 <p>In popular discussions, newer languages often receive more attention because they introduce visible features, safer defaults, or modern developer tools.</p>
@@ -44343,8 +44367,14 @@ section.blank h1 {
 }
 </code></pre>
 <div class="justify lh-10">
+<ul>
+<li>
 <p>you are using a language with a history that reaches back to a small research group, limited hardware, and a practical need to build better tools.</p>
+</li>
+<li>
 <p>That small language helped make operating systems portable, made systems software easier to maintain, and influenced generations of programming languages and programmers.</p>
+</li>
+</ul>
 </div>
 <footer>CSCI 112 | Programming with C |  J. L. Pach</footer>
 </section>
