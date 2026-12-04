@@ -60,16 +60,16 @@ CSCI:
 
 ...
 
-### 2. [CSCI 332 — Design & Analysis of Algorithms]({{ '/teaching/csci-232/' | relative_url }})
+### 2. [CSCI 332 — Design & Analysis of Algorithms]({{ '/teaching/csci-332/' | relative_url }})
 
 ...
 
-### 3. [CSCI 361 — Computer Architecture]({{ '/teaching/esof-322/' | relative_url }})
+### 3. [CSCI 361 — Computer Architecture]({{ '/teaching/esof-361/' | relative_url }})
 
 ...
 
 ESOF:
 
-### 4. [ESOF 427 — Software Design & Architecture]({{ '/teaching/csci-446/' | relative_url }})
+### 4. [ESOF 427 — Software Design & Architecture]({{ '/teaching/csci-427/' | relative_url }})
 
 ...

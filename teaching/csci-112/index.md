@@ -38,6 +38,9 @@ This course provides a comprehensive introduction to the C programming language.
 * __Lecture 18__ — [HTML]({{ '/teaching/csci-112/lectures/lecture18/' | relative_url }}) \| [PDF]({{ '/teaching/csci-112/lectures/lecture18/index.pdf' | relative_url }})
 * __Lecture 19__ — [HTML]({{ '/teaching/csci-112/lectures/lecture19/' | relative_url }}) \| [PDF]({{ '/teaching/csci-112/lectures/lecture19/index.pdf' | relative_url }})
 * __Lecture 20__ — [HTML]({{ '/teaching/csci-112/lectures/lecture20/' | relative_url }}) \| [PDF]({{ '/teaching/csci-112/lectures/lecture20/index.pdf' | relative_url }})
+* __Lecture 21__ — [HTML]({{ '/teaching/csci-112/lectures/lecture21/' | relative_url }}) \| [PDF]({{ '/teaching/csci-112/lectures/lecture21/index.pdf' | relative_url }})
+* __Lecture 22__ — [HTML]({{ '/teaching/csci-112/lectures/lecture22/' | relative_url }}) \| [PDF]({{ '/teaching/csci-112/lectures/lecture22/index.pdf' | relative_url }})
+
 
 ## Laboratories
 
