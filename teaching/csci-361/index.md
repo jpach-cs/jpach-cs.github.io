@@ -23,7 +23,7 @@ multiprocessor computers. Will consist of many small programming problems.
 ## Lecture Slides
 
 * __Lecture 01: Introduction to C__ — [HTML]({{ '/teaching/csci-361/lectures/lecture01-intro/' | relative_url }}) \| [PDF]({{ '/teaching/csci-361/lectures/lecture01-intro/index.pdf' | relative_url }})
-
+*
 
 
 ## Laboratories
