@@ -47,11 +47,11 @@ I am an interdisciplinary scientist and computer science educator with over 12 y
 
 * [CSCI 255 — Introduction Embedded Systems]({{ '/teaching/csci-255/' | relative_url }})
 * [CSCI 332 — Design & Analysis of Algorithms]({{ '/teaching/csci-332/' | relative_url }})
-* [CSCI 361 — Computer Architecture]({{ '/teaching/cssi-361/' | relative_url }})
+* [CSCI 361 — Computer Architecture]({{ '/teaching/csci-361/' | relative_url }})
 
 #### ESOF:
 
-* [ESOF 427 — Software Design & Architecture]({{ '/teaching/csci-427/' | relative_url }})
+* [ESOF 427 — Software Design & Architecture]({{ '/teaching/esof-427/' | relative_url }})
 
 ## Core Research Interests
 
