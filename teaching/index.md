@@ -64,12 +64,12 @@ CSCI:
 
 ...
 
-### 3. [CSCI 361 — Computer Architecture]({{ '/teaching/esof-361/' | relative_url }})
+### 3. [CSCI 361 — Computer Architecture]({{ '/teaching/csci-361/' | relative_url }})
 
 ...
 
 ESOF:
 
-### 4. [ESOF 427 — Software Design & Architecture]({{ '/teaching/csci-427/' | relative_url }})
+### 4. [ESOF 427 — Software Design & Architecture]({{ '/teaching/esof-427/' | relative_url }})
 
 ...
